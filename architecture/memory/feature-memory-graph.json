@@ -262,6 +262,11 @@
     },
     {
       "fromId": "implement-postgresql-datasource-defaults",
+      "toId": "directory:.github/workflows",
+      "type": "implemented_by"
+    },
+    {
+      "fromId": "implement-postgresql-datasource-defaults",
       "toId": "directory:src",
       "type": "implemented_by"
     },
@@ -494,6 +499,12 @@
       "type": "module"
     },
     {
+      "id": "directory:.github/workflows",
+      "name": "Workflows",
+      "sourcePath": ".github/workflows/deploy.yml",
+      "type": "module"
+    },
+    {
       "id": "AUTH-263",
       "metadata": {
         "source": "jira-pr-rebuild",
@@ -601,9 +612,9 @@
     }
   ],
   "summary": {
-    "edgeCount": 39,
+    "edgeCount": 40,
     "edgeTypeCounts": {
-      "implemented_by": 4,
+      "implemented_by": 5,
       "implements": 10,
       "modifies": 20,
       "provides": 5
@@ -611,11 +622,11 @@
     "errorCount": 0,
     "findingCount": 0,
     "infoCount": 0,
-    "nodeCount": 34,
+    "nodeCount": 35,
     "nodeTypeCounts": {
       "capability": 5,
       "feature": 13,
-      "module": 4,
+      "module": 5,
       "ticket": 12
     },
     "severityCounts": {

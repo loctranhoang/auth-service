@@ -477,6 +477,8 @@
         "ticketId": "AUTH-250"
       },
       "name": "Implement PostgreSQL datasource defaults",
+      "relatedCapabilities": [],
+      "relatedDecisions": [],
       "status": "done",
       "title": "Implement PostgreSQL datasource defaults"
     },

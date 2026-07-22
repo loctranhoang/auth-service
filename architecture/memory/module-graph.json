@@ -3,6 +3,21 @@
   "@type": "ModuleGraph",
   "modules": [
     {
+      "confidence": 1,
+      "directory": ".github/workflows",
+      "id": "directory:.github/workflows",
+      "kind": "directory",
+      "metadata": {
+        "evidenceFiles": [
+          ".github/workflows/deploy.yml"
+        ],
+        "source": "post-execution-memory-update-proposal"
+      },
+      "name": "Workflows",
+      "sourcePath": ".github/workflows/deploy.yml",
+      "status": "detected"
+    },
+    {
       "capabilities": [],
       "confidence": 1,
       "directory": ".",
@@ -20,6 +35,7 @@
       "tags": []
     },
     {
+      "capabilities": [],
       "confidence": 1,
       "directory": "src",
       "id": "directory:src",
@@ -32,7 +48,8 @@
       },
       "name": "Src",
       "sourcePath": "src/app.ts",
-      "status": "detected"
+      "status": "detected",
+      "tags": []
     },
     {
       "capabilities": [],
@@ -69,6 +86,54 @@
   ],
   "name": "auth-service module graph",
   "relationships": [
+    {
+      "metadata": {
+        "keys": [
+          "branches",
+          "build-and-publish",
+          "cache",
+          "cancel-in-progress",
+          "concurrency",
+          "contents",
+          "default",
+          "DEFAULT_IMAGE_TAG",
+          "description",
+          "distribution",
+          "env",
+          "group",
+          "id",
+          "IMAGE_NAME",
+          "image_ref",
+          "image_tag",
+          "inputs",
+          "java-version",
+          "jobs",
+          "name",
+          "on",
+          "outputs",
+          "packages",
+          "paths",
+          "permissions",
+          "push",
+          "REGISTRY",
+          "requested_tag",
+          "required",
+          "run",
+          "run_migrations",
+          "runs-on",
+          "shell",
+          "steps",
+          "type",
+          "uses",
+          "with",
+          "workflow_dispatch"
+        ],
+        "sourcePath": ".github/workflows/deploy.yml"
+      },
+      "source": "directory:.github/workflows",
+      "target": "configuration:.github/workflows/deploy.yml",
+      "type": "configures"
+    },
     {
       "metadata": {
         "keys": [
