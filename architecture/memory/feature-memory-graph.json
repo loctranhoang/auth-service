@@ -261,6 +261,16 @@
       "type": "modifies"
     },
     {
+      "fromId": "implement-postgresql-datasource-defaults",
+      "toId": "directory:src",
+      "type": "implemented_by"
+    },
+    {
+      "fromId": "implement-postgresql-datasource-defaults",
+      "toId": "postgresql-datasource-defaults",
+      "type": "provides"
+    },
+    {
       "fromId": "user-registration-login",
       "toId": "auth",
       "type": "provides"
@@ -300,6 +310,11 @@
     {
       "id": "auth-service-local-environment-example",
       "name": "auth-service local environment example",
+      "type": "capability"
+    },
+    {
+      "id": "postgresql-datasource-defaults",
+      "name": "postgresql datasource defaults",
       "type": "capability"
     },
     {
@@ -399,6 +414,15 @@
       "type": "feature"
     },
     {
+      "id": "implement-postgresql-datasource-defaults",
+      "metadata": {
+        "ticketId": "AUTH-250"
+      },
+      "name": "Implement PostgreSQL datasource defaults",
+      "sourcePath": "README.md",
+      "type": "feature"
+    },
+    {
       "description": "## Scope\n\nInitialize the auth-service module as a Spring Boot backend service.\n\n## Context\n\nThis is the first test ticket for running the full DevFlow cycle:\n\nJira → DevFlow → GitLab branch → AI planning → code generation → validation → PR\n\n## Repository\n\n## Requirements\n\n- Create a new Spring Boot project for auth-service.\n- Use Maven project metadata:\n  - groupId: com.az.auth\n  - artifactId: auth-service\n  - version: 0.0.1-SNAPSHOT\n  - name: auth-service\n  - basePackage: com.az.auth\n  - Java Version: 21\n- Support runtime environments:\n  - local\n  - dev\n  - staging\n  - prod\n- The project should be buildable and testable locally.\n\n## Acceptance Criteria\n\n- The repository contains a valid Spring Boot project.\n- Maven build succeeds.\n- Basic application startup test exists.\n- Environment profile configuration exists for local, dev, staging, and prod.\n- DevFlow can create a GitLab branch and pull request for this ticket.",
       "id": "auth-182-initialize-auth-service-project",
       "metadata": {
@@ -464,6 +488,12 @@
       "type": "module"
     },
     {
+      "id": "directory:src",
+      "name": "Src",
+      "sourcePath": "src/app.ts",
+      "type": "module"
+    },
+    {
       "id": "AUTH-263",
       "metadata": {
         "source": "jira-pr-rebuild",
@@ -497,6 +527,14 @@
         "ticketId": "AUTH-247"
       },
       "name": "Add PostgreSQL Database Connectivity for Testing Phase",
+      "type": "ticket"
+    },
+    {
+      "id": "AUTH-250",
+      "metadata": {
+        "ticketId": "AUTH-250"
+      },
+      "name": "AUTH-250",
       "type": "ticket"
     },
     {
@@ -563,22 +601,22 @@
     }
   ],
   "summary": {
-    "edgeCount": 37,
+    "edgeCount": 39,
     "edgeTypeCounts": {
-      "implemented_by": 3,
+      "implemented_by": 4,
       "implements": 10,
       "modifies": 20,
-      "provides": 4
+      "provides": 5
     },
     "errorCount": 0,
     "findingCount": 0,
     "infoCount": 0,
-    "nodeCount": 30,
+    "nodeCount": 34,
     "nodeTypeCounts": {
-      "capability": 4,
-      "feature": 12,
-      "module": 3,
-      "ticket": 11
+      "capability": 5,
+      "feature": 13,
+      "module": 4,
+      "ticket": 12
     },
     "severityCounts": {
       "error": 0,

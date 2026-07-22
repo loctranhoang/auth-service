@@ -38,6 +38,8 @@
         "ticketId": "AUTH-282"
       },
       "name": "Add Auth-Service Local Environment Example",
+      "relatedCapabilities": [],
+      "relatedDecisions": [],
       "status": "done",
       "title": "Add Auth-Service Local Environment Example"
     },
@@ -438,6 +440,45 @@
       "source": "jira-pr-rebuild",
       "status": "done",
       "ticketId": "AUTH-263"
+    },
+    {
+      "category": "postgresql-datasource-defaults",
+      "confidence": 1,
+      "description": "Goal:\nConfigure PostgreSQL datasource defaults for auth-service.\n\nAcceptance Criteria:\n- Datasource defaults are configured.",
+      "evidence": {
+        "evidence": [
+          {
+            "filePath": "src/app.ts",
+            "id": "changed-file-src-app-ts",
+            "kind": "source-code",
+            "source": "scanner",
+            "summary": "Changed source-code evidence: src/app.ts."
+          },
+          {
+            "id": "ticket-auth-250",
+            "kind": "ticket",
+            "source": "scanner",
+            "summary": "Completed ticket evidence: AUTH-250.",
+            "ticketId": "AUTH-250"
+          }
+        ],
+        "ticketId": "AUTH-250"
+      },
+      "featureId": "implement-postgresql-datasource-defaults",
+      "id": "implement-postgresql-datasource-defaults",
+      "metadata": {
+        "capabilityIds": [
+          "postgresql-datasource-defaults"
+        ],
+        "moduleIds": [
+          "directory:src"
+        ],
+        "source": "post-execution-memory-update-proposal",
+        "ticketId": "AUTH-250"
+      },
+      "name": "Implement PostgreSQL datasource defaults",
+      "status": "done",
+      "title": "Implement PostgreSQL datasource defaults"
     },
     {
       "category": "auth",

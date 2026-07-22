@@ -21,6 +21,22 @@
     },
     {
       "confidence": 1,
+      "directory": "src",
+      "id": "directory:src",
+      "kind": "directory",
+      "metadata": {
+        "evidenceFiles": [
+          "src/app.ts"
+        ],
+        "source": "post-execution-memory-update-proposal"
+      },
+      "name": "Src",
+      "sourcePath": "src/app.ts",
+      "status": "detected"
+    },
+    {
+      "capabilities": [],
+      "confidence": 1,
       "directory": "src/main/resources",
       "id": "directory:src/main/resources",
       "kind": "directory",
@@ -32,7 +48,8 @@
       },
       "name": "Resources",
       "sourcePath": "src/main/resources/application-local.yml",
-      "status": "detected"
+      "status": "detected",
+      "tags": []
     },
     {
       "capabilities": [],

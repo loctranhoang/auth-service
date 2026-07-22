@@ -23,6 +23,16 @@
       "name": "auth-service local environment example"
     },
     {
+      "id": "postgresql-datasource-defaults",
+      "metadata": {
+        "moduleIds": [
+          "directory:src"
+        ],
+        "source": "post-execution-memory-update-proposal"
+      },
+      "name": "postgresql datasource defaults"
+    },
+    {
       "id": "user-login",
       "metadata": {
         "moduleIds": [
